@@ -21,4 +21,4 @@ jobs:
           sed -i 's#https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js#three.min.js#' app/src/main/assets/index.html
       - run: gradle assembleDebug
       - uses: actions/upload-artifact@v4
-        with: { name: PingPo
+        with: { name: PingPong-APK, path: app/build/outputs/apk/debug/app-debug.apk }
